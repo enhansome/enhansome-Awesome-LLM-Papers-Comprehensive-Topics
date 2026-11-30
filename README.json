@@ -114,7 +114,7 @@
             "open_issues": 1622,
             "owner": "run-llama",
             "repo": "llama_index",
-            "stars": 53054,
+            "stars": 53076,
             "topics": [
               "agents",
               "application",
@@ -142,11 +142,11 @@
             "id": 552661142,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T22:37:30Z",
-            "open_issues": 787,
+            "last_commit": "2026-11-29T08:16:46Z",
+            "open_issues": 791,
             "owner": "langchain-ai",
             "repo": "langchain",
-            "stars": 150119,
+            "stars": 150161,
             "topics": [
               "agents",
               "ai",
@@ -220,11 +220,11 @@
             "id": 626805178,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T00:49:51Z",
-            "open_issues": 1337,
+            "last_commit": "2026-11-30T03:23:17Z",
+            "open_issues": 1340,
             "owner": "langgenius",
             "repo": "dify",
-            "stars": 162069,
+            "stars": 162125,
             "topics": [
               "agent",
               "agentic-ai",
@@ -282,11 +282,11 @@
             "id": 725205304,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T02:58:53Z",
-            "open_issues": 611,
+            "last_commit": "2026-11-30T03:20:29Z",
+            "open_issues": 588,
             "owner": "unslothai",
             "repo": "unsloth",
-            "stars": 80446,
+            "stars": 80523,
             "topics": [
               "agent",
               "ai",
@@ -325,10 +325,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-27T21:56:35Z",
-            "open_issues": 88,
+            "open_issues": 92,
             "owner": "567-labs",
             "repo": "instructor",
-            "stars": 14154,
+            "stars": 14155,
             "topics": [
               "openai",
               "openai-function-calli",
@@ -356,7 +356,7 @@
             "open_issues": 44,
             "owner": "deepseek-ai",
             "repo": "DeepSeek-Math",
-            "stars": 3516,
+            "stars": 3515,
             "topics": []
           },
           "first_seen": "2026-08-28T06:06:00.133Z"
@@ -377,7 +377,7 @@
             "open_issues": 98,
             "owner": "getumbrel",
             "repo": "llama-gpt",
-            "stars": 10925,
+            "stars": 10926,
             "topics": [
               "ai",
               "chatgpt",
@@ -415,7 +415,7 @@
             "open_issues": 79,
             "owner": "openai",
             "repo": "simple-evals",
-            "stars": 4716,
+            "stars": 4715,
             "topics": []
           },
           "first_seen": "2026-08-28T06:06:00.133Z"
@@ -482,7 +482,7 @@
             "open_issues": 1,
             "owner": "gokayfem",
             "repo": "awesome-vlm-architectures",
-            "stars": 1369,
+            "stars": 1370,
             "topics": [
               "ai-agents",
               "architecture-diagrams",
@@ -524,7 +524,7 @@
             "open_issues": 30,
             "owner": "RUCAIBox",
             "repo": "LLMSurvey",
-            "stars": 12237,
+            "stars": 12235,
             "topics": [
               "chain-of-thought",
               "chatgpt",
@@ -647,7 +647,7 @@
             "open_issues": 12,
             "owner": "opendilab",
             "repo": "awesome-RLHF",
-            "stars": 4435,
+            "stars": 4434,
             "topics": [
               "deep-learning",
               "deep-reinforcement-learning",
@@ -701,10 +701,10 @@
             "language": "Shell",
             "license": "CC0-1.0",
             "last_commit": "2026-11-16T01:49:23Z",
-            "open_issues": 548,
+            "open_issues": 560,
             "owner": "tensorchord",
             "repo": "Awesome-LLMOps",
-            "stars": 5983,
+            "stars": 5984,
             "topics": [
               "ai-development-tools",
               "awesome-list",
@@ -760,7 +760,7 @@
             "open_issues": 121,
             "owner": "BradyFU",
             "repo": "Awesome-Multimodal-Large-Language-Models",
-            "stars": 18096,
+            "stars": 18097,
             "topics": [
               "chain-of-thought",
               "in-context-learning",
@@ -940,7 +940,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2025-07-31T02:38:24Z",
-            "open_issues": 516,
+            "open_issues": 518,
             "owner": "Hannibal046",
             "repo": "Awesome-LLM",
             "stars": 27525,
@@ -985,7 +985,7 @@
             "open_issues": 0,
             "owner": "llm-jp",
             "repo": "awesome-japanese-llm",
-            "stars": 1449,
+            "stars": 1450,
             "topics": [
               "foundation-models",
               "generative-ai",
@@ -1200,7 +1200,7 @@
             "open_issues": 0,
             "owner": "Timothyxxx",
             "repo": "Chain-of-ThoughtsPapers",
-            "stars": 2102,
+            "stars": 2103,
             "topics": [
               "chain-of-thought",
               "codex",
@@ -1226,10 +1226,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T23:09:29Z",
-            "open_issues": 31,
+            "open_issues": 32,
             "owner": "openinterpreter",
             "repo": "openinterpreter",
-            "stars": 68996,
+            "stars": 69000,
             "topics": [
               "acp",
               "coding-agent",
@@ -1258,7 +1258,7 @@
             "open_issues": 141,
             "owner": "OpenBMB",
             "repo": "ChatDev",
-            "stars": 34900,
+            "stars": 34902,
             "topics": []
           },
           "first_seen": "2026-08-28T06:06:00.133Z"
@@ -1279,7 +1279,7 @@
             "open_issues": 18,
             "owner": "Paitesanshi",
             "repo": "LLM-Agent-Survey",
-            "stars": 2911,
+            "stars": 2910,
             "topics": []
           },
           "first_seen": "2026-08-28T06:06:00.133Z"
@@ -1469,10 +1469,10 @@
             "language": null,
             "license": "NOASSERTION",
             "last_commit": "2026-08-21T18:52:45Z",
-            "open_issues": 1371,
+            "open_issues": 1383,
             "owner": "e2b-dev",
             "repo": "awesome-ai-agents",
-            "stars": 31111,
+            "stars": 31120,
             "topics": [
               "agent",
               "ai",
@@ -1609,7 +1609,7 @@
             "open_issues": 72,
             "owner": "hyp1231",
             "repo": "awesome-llm-powered-agent",
-            "stars": 2259,
+            "stars": 2258,
             "topics": [
               "awesome-list",
               "chatgpt",
@@ -1689,11 +1689,11 @@
             "id": 639195966,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T01:03:18Z",
-            "open_issues": 597,
+            "last_commit": "2026-11-30T03:16:20Z",
+            "open_issues": 596,
             "owner": "kyegomez",
             "repo": "swarms",
-            "stars": 7407,
+            "stars": 7408,
             "topics": [
               "agentic-ai",
               "agentic-workflow",
@@ -1733,7 +1733,7 @@
             "open_issues": 108,
             "owner": "lavague-ai",
             "repo": "LaVague",
-            "stars": 6398,
+            "stars": 6399,
             "topics": [
               "ai",
               "browser",
@@ -1792,7 +1792,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:01:17.698Z",
+    "last_updated": "2026-11-30T03:24:01.470Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome LLM Papers and repos on very comprehensive topics.",
